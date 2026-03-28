@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title> Array program</title>
+    </head>
+    <body>
+        <h2> Merged Array Result</h2>
+        <script>
+     let arr1 =[153,121,10];
+     let arr2 =[7,9,22];
+     let merged = arr1.concat(arr2);
+     let result ="Merge Array:"+merged+"<br><br>";
+     for (let i=0; i <merged.length; i++)
+     {
+        let num =merged[i];
+        result +="<b>Number:</b>"=num + "<br>";
+        if (num % 2 === 0)
+     {
+        result += "odd<br>";
+     let original = num;
+     let reverse = 0;
+     let temp = num;
+     while (temp > 0)
+     {
+        let digit = temp % 10;
+        reverse = reverse * 10 + digit;
+        temp = Math.floor (temp/10);
+     }
+     if(orginal===reversed)
+     {
+        result +="Palindrome <br>";
+     }
+     else 
+     {
+        result += "Not palindrome <br>";
+     }
+     let sum= 0;
+     temp = num;
+     let digit =num.to string().length;
+     while (temp > 0)
+     {
+        let digit = temp % 10;
+        sum += digit ** digits;
+        temp = Math.floor (temp/10);
+
+     }
+     if (sum === num)
+     {
+        result += "Armstrong <br>";
+
+     }
+     else 
+     {
+        result += "Not Armstrong <br>";
+
+     }
+     result += "<br>";
+     }
+     document. get Elements By Id ("output").inner
+     html =result;
+     </script>
+</body>
+</html>
+
+     
+      
+
+
